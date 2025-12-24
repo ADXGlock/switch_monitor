@@ -1,0 +1,9 @@
+config.json
+config.json.bak
+state.json
+.env
+switches.csv
+/logs
+/__pycache__
+/mockups
+switches.csv.bak

@@ -1,0 +1,39 @@
+{
+  "poll_interval_seconds": 300,
+  "ping_timeout_ms": 1000,
+  "state_file": "state.json",
+  "state_write_on_change": true,
+  "switches_file": "switches.csv",
+  "output": {
+    "color": true,
+    "show_timestamps": true,
+    "show_headers": true
+  },
+  "logging": {
+    "enabled": true,
+    "directory": "logs"
+  },
+  "email": {
+    "_comment": [
+      "Email settings: set enabled true to send alerts/status.",
+      "smtp_username/password are optional; leave blank for no-auth servers.",
+      "smtp_password_env reads from environment or .env next to config.json and falls back to smtp_password."
+    ],
+    "enabled": false,
+    "alerts_enabled": true,
+    "status_enabled": false,
+    "status_interval_minutes": 60,
+    "smtp_host": "smtp.example.com",
+    "smtp_port": 587,
+    "smtp_username": "monitor@example.com",
+    "smtp_password": "",
+    "smtp_password_env": "SMTP_PASSWORD",
+    "use_tls": true,
+    "use_ssl": false,
+    "from_address": "monitor@example.com",
+    "to_addresses": [
+      "it-team@example.com"
+    ],
+    "subject_prefix": "[Switch Monitor]"
+  }
+}

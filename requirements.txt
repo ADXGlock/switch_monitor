@@ -1,0 +1,2 @@
+# Optional GUI dependency.
+PySide6>=6.5
